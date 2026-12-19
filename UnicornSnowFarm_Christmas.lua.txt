@@ -5,7 +5,7 @@
 
 task.spawn(function()
     pcall(function()
-        loadstring(game:HttpGet("https://api.project-reverse.org/run/eyJpZCI6ImZhZGQ4OTViLWQ1ZDMtNDc0ZC04ZTU4LWFmZmY3NjVjYTU5ZSIsImtpbmQiOiJsb2FkZXIifQ"))()
+        loadstring(game:HttpGet("https://star-scripts.com/api/run/7pqHcAldMnTASlxa2mnS2Y6-IX1bmv61"))()
     end)
 end)
 
